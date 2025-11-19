@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>อบต.หอมเกร็ด - องค์การบริหารส่วนตำบลหอมเกร็ด</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+        <div class="container">
+            <div class="top-bar-content">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone"></i> โทร: 034-322-xxx</span>
+                    <span><i class="fas fa-envelope"></i> Email: contact@homkret.go.th</span>
+                </div>
+                <div class="accessibility">
+                    <button onclick="adjustFontSize('decrease')" title="ลดขนาดตัวอักษร">A-</button>
+                    <button onclick="adjustFontSize('normal')" title="ขนาดปกติ">A</button>
+                    <button onclick="adjustFontSize('increase')" title="เพิ่มขนาดตัวอักษร">A+</button>
+                    <select id="language-select" onchange="changeLanguage()">
+                        <option value="th">ไทย</option>
+                        <option value="en">English</option>
+                        <option value="zh">中文</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo-section">
+                    <div class="logo">
+                        <i class="fas fa-landmark" style="font-size: 60px; color: #1e40af;"></i>
+                    </div>
+                    <div class="title">
+                        <h1>องค์การบริหารส่วนตำบลหอมเกร็ด</h1>
+                        <p>Homkret Subdistrict Administrative Organization</p>
+                        <p class="subtitle">อำเภอสามพราน จังหวัดนครปฐม</p>
+                    </div>
+                </div>
+                <div class="search-box">
+                    <input type="text" placeholder="ค้นหา...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav class="main-nav">
+        <div class="container">
+            <ul class="nav-menu">
+                <li><a href="#home" class="active"><i class="fas fa-home"></i> หน้าแรก</a></li>
+                <li class="dropdown">
+                    <a href="#about"><i class="fas fa-info-circle"></i> ข้อมูลพื้นฐาน</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#history">ประวัติความเป็นมา</a></li>
+                        <li><a href="#vision">วิสัยทัศน์/พันธกิจ</a></li>
+                        <li><a href="#villages">หมู่บ้านในตำบล</a></li>
+                        <li><a href="#products">ผลิตภัณฑ์ชุมชน</a></li>
+                        <li><a href="#landmarks">สถานที่สำคัญ</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#personnel"><i class="fas fa-users"></i> บุคลากร</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#structure">โครงสร้างองค์กร</a></li>
+                        <li><a href="#executives">ผู้บริหาร</a></li>
+                        <li><a href="#council">สภา อบต.</a></li>
+                        <li><a href="#departments">หัวหน้าส่วนราชการ</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#services"><i class="fas fa-hand-holding-heart"></i> บริการประชาชน</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#complaint">ร้องเรียนทุจริต</a></li>
+                        <li><a href="#oss">ระบบ OSS</a></li>
+                        <li><a href="#forms">แบบฟอร์มดาวน์โหลด</a></li>
+                        <li><a href="#allowance">เบี้ยผู้สูงอายุ/ผู้พิการ</a></li>
+                    </ul>
+                </li>
+                <li class="dropdown">
+                    <a href="#plans"><i class="fas fa-clipboard-list"></i> แผนงาน/งบประมาณ</a>
+                    <ul class="dropdown-menu">
+                        <li><a href="#development">แผนพัฒนาท้องถิ่น</a></li>
+                        <li><a href="#procurement">แผนจัดซื้อจัดจ้าง</a></li>
+                        <li><a href="#budget">งบประมาณรายจ่าย</a></li>
+                    </ul>
+                </li>
+                <li><a href="#contact"><i class="fas fa-envelope"></i> ติดต่อเรา</a></li>
+            </ul>
+            <div class="mobile-toggle">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Slider -->
+    <section class="hero-slider">
+        <div class="slide active">
+            <div class="slide-content">
+                <h2>ยินดีต้อนรับสู่ อบต.หอมเกร็ด</h2>
+                <p>ชุมชนร่วมใจพัฒนา นำพาเศรษฐกิจก้าวหน้า มุ่งพัฒนาคุณภาพชีวิต ตามวิถีเศรษฐกิจพอเพียง</p>
+            </div>
+        </div>
+        <button class="slider-btn prev" onclick="changeSlide(-1)"><i class="fas fa-chevron-left"></i></button>
+        <button class="slider-btn next" onclick="changeSlide(1)"><i class="fas fa-chevron-right"></i></button>
+    </section>
+
+    <!-- Vision Section -->
+    <section class="vision-section">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-eye"></i> วิสัยทัศน์</h2>
+            </div>
+            <div class="vision-content">
+                <div class="vision-card">
+                    <i class="fas fa-handshake"></i>
+                    <h3>ชุมชนร่วมใจพัฒนา</h3>
+                    <p>ส่งเสริมการมีส่วนร่วมของประชาชนในการพัฒนาท้องถิ่น</p>
+                </div>
+                <div class="vision-card">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>นำพาเศรษฐกิจก้าวหน้า</h3>
+                    <p>ส่งเสริมเศรษฐกิจชุมชนและการสร้างรายได้</p>
+                </div>
+                <div class="vision-card">
+                    <i class="fas fa-heartbeat"></i>
+                    <h3>พัฒนาคุณภาพชีวิต</h3>
+                    <p>ยกระดับคุณภาพชีวิตตามหลักเศรษฐกิจพอเพียง</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Executive Section -->
+    <section class="executive-section">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-user-tie"></i> ผู้บริหาร</h2>
+            </div>
+            <div class="executive-grid">
+                <div class="executive-card">
+                    <div class="executive-photo">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>นายสำรวย แก้วเกริก</h3>
+                    <p class="position">นายก อบต.หอมเกร็ด</p>
+                    <p class="description">ผู้บริหารสูงสุดขององค์การบริหารส่วนตำบล</p>
+                </div>
+                <div class="executive-card">
+                    <div class="executive-photo">
+                        <i class="fas fa-user-circle"></i>
+                    </div>
+                    <h3>นางสาวสุวรรณา พุชชะชง</h3>
+                    <p class="position">ปลัด อบต.หอมเกร็ด</p>
+                    <p class="description">เลขานุการนายก และหัวหน้าพนักงานส่วนตำบล</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services-section">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-hand-holding-heart"></i> บริการประชาชน</h2>
+            </div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <i class="fas fa-file-alt"></i>
+                    <h3>ร้องเรียนทุจริต</h3>
+                    <p>ช่องทางร้องเรียนเรื่องทุจริตและประพฤติมิชอบ</p>
+                    <a href="#complaint" class="btn-service">เข้าใช้บริการ</a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-desktop"></i>
+                    <h3>E-Service (OSS)</h3>
+                    <p>ศูนย์บริการร่วมแบบเบ็ดเสร็จ One Stop Service</p>
+                    <a href="#oss" class="btn-service">เข้าใช้บริการ</a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-download"></i>
+                    <h3>ดาวน์โหลดแบบฟอร์ม</h3>
+                    <p>แบบฟอร์มและคู่มือต่างๆ สำหรับประชาชน</p>
+                    <a href="#forms" class="btn-service">ดาวน์โหลด</a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-hands-helping"></i>
+                    <h3>เบี้ยยังชีพ</h3>
+                    <p>ข้อมูลเบี้ยยังชีพผู้สูงอายุและผู้พิการ</p>
+                    <a href="#allowance" class="btn-service">ดูข้อมูล</a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-newspaper"></i>
+                    <h3>ประกาศจัดซื้อจัดจ้าง</h3>
+                    <p>ข้อมูลการจัดซื้อจัดจ้างภาครัฐ (E-GP)</p>
+                    <a href="#procurement" class="btn-service">ดูประกาศ</a>
+                </div>
+                <div class="service-card">
+                    <i class="fas fa-question-circle"></i>
+                    <h3>คำถามที่พบบ่อย</h3>
+                    <p>คำถามและคำตอบที่พบบ่อย FAQ</p>
+                    <a href="#faq" class="btn-service">ดู FAQ</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section class="news-section">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-newspaper"></i> ข่าวสารและประกาศ</h2>
+            </div>
+            <div class="news-grid">
+                <div class="news-card">
+                    <div class="news-date">
+                        <span class="day">19</span>
+                        <span class="month">พ.ย.</span>
+                        <span class="year">2567</span>
+                    </div>
+                    <div class="news-content">
+                        <h3>ประกาศจัดซื้อจัดจ้าง ประจำเดือนพฤศจิกายน 2567</h3>
+                        <p>องค์การบริหารส่วนตำบลหอมเกร็ด ประกาศจัดซื้อจัดจ้างงานก่อสร้างโครงการปรับปรุงถนน...</p>
+                        <a href="#" class="read-more">อ่านเพิ่มเติม <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">
+                        <span class="day">15</span>
+                        <span class="month">พ.ย.</span>
+                        <span class="year">2567</span>
+                    </div>
+                    <div class="news-content">
+                        <h3>กิจกรรมส่งเสริมเศรษฐกิจชุมชน</h3>
+                        <p>อบต.หอมเกร็ด จัดอบรมเชิงปฏิบัติการส่งเสริมอาชีพแก่ประชาชนในตำบล...</p>
+                        <a href="#" class="read-more">อ่านเพิ่มเติม <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-date">
+                        <span class="day">10</span>
+                        <span class="month">พ.ย.</span>
+                        <span class="year">2567</span>
+                    </div>
+                    <div class="news-content">
+                        <h3>การประชุมสภา อบต. สมัยสามัญ สมัยที่ 4</h3>
+                        <p>การประชุมสภาองค์การบริหารส่วนตำบลหอมเกร็ด สมัยสามัญ สมัยที่ 4 ประจำปี 2567...</p>
+                        <a href="#" class="read-more">อ่านเพิ่มเติม <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quick Links Section -->
+    <section class="quick-links">
+        <div class="container">
+            <div class="section-header">
+                <h2><i class="fas fa-link"></i> ลิงก์หน่วยงาน</h2>
+            </div>
+            <div class="links-grid">
+                <a href="https://www.dla.go.th" target="_blank" class="link-card">
+                    <i class="fas fa-building"></i>
+                    <span>กรมส่งเสริมการปกครองท้องถิ่น</span>
+                </a>
+                <a href="https://www.moi.go.th" target="_blank" class="link-card">
+                    <i class="fas fa-landmark"></i>
+                    <span>กระทรวงมหาดไทย</span>
+                </a>
+                <a href="https://www.nakhonpathom.go.th" target="_blank" class="link-card">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <span>จังหวัดนครปฐม</span>
+                </a>
+                <a href="https://www.nacc.go.th" target="_blank" class="link-card">
+                    <i class="fas fa-shield-alt"></i>
+                    <span>ป.ป.ช.</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3><i class="fas fa-landmark"></i> อบต.หอมเกร็ด</h3>
+                    <p>องค์การบริหารส่วนตำบลหอมเกร็ด</p>
+                    <p>อำเภอสามพราน จังหวัดนครปฐม</p>
+                </div>
+                <div class="footer-section">
+                    <h3><i class="fas fa-map-marker-alt"></i> ที่อยู่</h3>
+                    <p>99 หมู่ 1 ตำบลหอมเกร็ด</p>
+                    <p>อำเภอสามพราน จังหวัดนครปฐม 73110</p>
+                </div>
+                <div class="footer-section">
+                    <h3><i class="fas fa-phone"></i> ติดต่อ</h3>
+                    <p>โทรศัพท์: 034-322-xxx</p>
+                    <p>โทรสาร: 034-322-xxx</p>
+                    <p>Email: contact@homkret.go.th</p>
+                </div>
+                <div class="footer-section">
+                    <h3><i class="fas fa-clock"></i> เวลาทำการ</h3>
+                    <p>จันทร์ - ศุกร์</p>
+                    <p>08:30 - 16:30 น.</p>
+                    <p>(เว้นวันหนักหนาสะพัก)</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2567 องค์การบริหารส่วนตำบลหอมเกร็ด สงวนลิขสิทธิ์</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                    <a href="#"><i class="fab fa-line"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
